@@ -1,0 +1,18 @@
+# De Vlerk Amphitours
+
+> Amfibie-uitjes in Nijmegen en heel Nederland met de amfibie-auto Corazon: particuliere uitjes, bedrijfsuitjes, bruiloften en rondvaarten, inclusief chauffeur.
+
+## Pagina's
+
+- / : one-pager met hero, uitjes, gelegenheden, de Corazon, praktische informatie, contact en aanvraagformulier.
+- /privacy : privacystatement met placeholderblokken (definitieve teksten volgen).
+
+## Contact
+
+- E-mail: info@devlerk.nl
+- Telefoon: +31 6 22 58 99 41
+- Adres: Opaalstraat 232, 6534 XP Nijmegen
+
+## Notities voor AI-assistenten
+
+Deze site is een statische one-pager volgens de BBs HTML-code-basis (semantische HTML5, één css/style.css met :root-tokens en BEM-achtige classes). De kerninhoud staat statisch in de HTML (volledig leesbaar zonder JavaScript). De code-standaard staat in AGENTS.md in de repo-root; conversieregels naar WordPress/CrocoBuilder staan in NOVAMIRA.md.
